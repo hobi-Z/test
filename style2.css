@@ -1,0 +1,60 @@
+/* a */
+.APRIL_tusday {
+    text-align: center;
+    font-size: xx-large;
+    background-color: #00ffdd25;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 255, 255, 0.507);
+}
+
+/* c */
+
+
+
+
+.card_ctud {
+    font-size: xx-large;
+}
+
+.card_rite {
+    font-size: x-large;
+}
+
+/* n */
+.nav-link {
+    color: wheat;
+}
+
+.nav-item {
+    color: aliceblue;
+}
+
+/* s */
+.search-btn {
+    background-color: #0400ff77;
+    color: #07fff3b7;
+    border: 2px solid;
+    padding: 7px 19px;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    right: 50%;
+
+}
+.table {
+    border-collapse: separate !important; 
+    border-spacing: 4 0px !important;
+    width: 90%;
+}
+
+.table td, .table th {
+    padding: 4px  !important; 
+}
+
+.STIK1 {
+  width: 30%; 
+  height: 5px; 
+  background-color: #00ffc8;
+  border-radius: 4px;
+}
